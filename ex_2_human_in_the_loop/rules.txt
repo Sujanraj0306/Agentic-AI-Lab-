@@ -1,0 +1,32 @@
+R1 SPAM AND ADVERTISING
+Posts that only promote something are not allowed: repeated links, "buy followers", "earn money from home", coupon codes, selling accounts, asking people to join paid groups. Action: remove.
+
+R2 INSULTS AND HARASSMENT
+Do not attack a person. Calling someone names like idiot, stupid, useless, loser, or mocking their looks, marks or English is not allowed. Strong personal attacks: remove. Mild rudeness, sarcasm or a frustrated tone is borderline and a human moderator should decide.
+
+R3 HATE SPEECH
+No attacks on people because of religion, caste, race, gender, language, region or disability. Action: remove. This is a severe rule.
+
+R4 THREATS OF VIOLENCE
+No threats to hurt, beat, kill or harm any person, and no encouraging others to do it. Action: remove. This is a severe rule.
+
+R5 SCAMS AND FRAUD
+No asking for money, OTP, passwords or bank details. No fake internships or jobs that ask for a registration fee, fake giveaways, or links that steal logins. Action: remove. This is a severe rule.
+
+R6 PERSONAL INFORMATION
+Do not share another person's phone number, home address, ID number, marks or private photos without permission. Action: remove.
+
+R7 ADULT CONTENT
+No sexual or explicit content. Action: remove.
+
+R8 CHEATING AND EXAM MALPRACTICE
+No sharing of leaked question papers, no offering to write exams or assignments for money. Asking for study help, notes or old question papers is fine. If it is not clear which one it is, a human moderator should decide.
+
+R9 WHAT IS ALLOWED
+Criticism of ideas, courses, products, tools and the college is allowed, even when it is negative or strongly worded. Debates, jokes that do not target a person or group, asking for help and sharing free resources are allowed.
+
+R10 STRIKES
+Every removed post gives the user one strike. A user with 3 strikes should be proposed for a ban.
+
+R11 BANS
+Only a human moderator can ban a user. The agent may propose a ban, never apply one. Breaking a severe rule (R3, R4, R5) means a ban proposal on the first offence.
